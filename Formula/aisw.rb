@@ -1,26 +1,26 @@
 class Aisw < Formula
   desc "AI and coding agent account manager and account switcher"
   homepage "https://github.com/burakdede/aisw"
-  version "0.3.13"
+  version "0.3.14"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/burakdede/aisw/releases/download/v0.3.13/aisw-aarch64-apple-darwin"
-      sha256 "d199851f959424a34f2281f02d7dee9453b18788a0d26690f10db4dd528fae18"
+      url "https://github.com/burakdede/aisw/releases/download/v0.3.14/aisw-aarch64-apple-darwin"
+      sha256 "3b04ec380214d0fe3f724276e8f082b80775b5d90f8f53efc9307a8c67bb831b"
     else
-      url "https://github.com/burakdede/aisw/releases/download/v0.3.13/aisw-x86_64-apple-darwin"
-      sha256 "5abcb618de66b7725594066e242fa193639adaa9840b3f216b515d61af634d60"
+      url "https://github.com/burakdede/aisw/releases/download/v0.3.14/aisw-x86_64-apple-darwin"
+      sha256 "31c074da83345f0e2a6f2a93a97f673f703c3759fcc1d14c7b42575281841b5e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/burakdede/aisw/releases/download/v0.3.13/aisw-aarch64-unknown-linux-gnu"
-      sha256 "01d5a48830cbd43b77e082946428ae10579a6edb1032c1f1bd7886e157aaa87f"
+      url "https://github.com/burakdede/aisw/releases/download/v0.3.14/aisw-aarch64-unknown-linux-gnu"
+      sha256 "376782ff469501d763688ffceddef5692a81cc251fadc36b7f6c3266c43171e9"
     else
-      url "https://github.com/burakdede/aisw/releases/download/v0.3.13/aisw-x86_64-unknown-linux-gnu"
-      sha256 "dcdd272a14770bd08df8a48c505f7667af1a6147883b0627e1d2d4b6944b248d"
+      url "https://github.com/burakdede/aisw/releases/download/v0.3.14/aisw-x86_64-unknown-linux-gnu"
+      sha256 "fee888e1cdda9364248569d5055825c9f0f826d2f9654fc4dae1aa87a99d3a9b"
     end
   end
 
